@@ -1,0 +1,21 @@
+name,email,department,salary,start_date
+Alice Johnson,alice@example.com,Engineering,85000,2020-03-15
+Bob Smith ,bob@example.com,Marketing,62000,2019-07-22
+Carol Davis,carol@example.com,Engineering,,2021-01-10
+David Wilson,david@example.com,Sales,58000,2018-11-05
+Eva Brown,,Finance,72000,2020-09-18
+Frank Miller,frank@example.com,Engineering,91000,2017-05-30
+Grace Lee,grace@example.com,,65000,2022-02-14
+Henry Clark,henry@example.com,Sales,,2019-12-01
+Ivy Martinez,ivy@example.com,Marketing,68000,2021-06-20
+Jack Anderson,jack@example.com,Engineering,88000,2020-08-11
+Alice Johnson,alice@example.com,Engineering,85000,2020-03-15
+Karen Thomas,karen@example.com,Finance,75000,
+Liam Garcia,liam@example.com,Engineering,82000,2021-04-25
+Mia Rodriguez,mia@example.com,Sales,59000,2019-10-17
+Noah Hernandez,noah@example.com,Marketing,,2020-12-03
+Bob Smith ,bob@example.com,Marketing,62000,2019-07-22
+Olivia Lopez,olivia@example.com,Finance,78000,2021-11-29
+Peter Gonzalez,peter@example.com,Engineering,95000,2016-08-08
+Alice Johnson,alice@example.com,Engineering,85000,2020-03-15
+Quinn Perez,quinn@example.com,Sales,61000,2022-03-12
